@@ -11,3 +11,4 @@ vsim.wlf
 *.elf
 *.objdump
 *.map
+software/
