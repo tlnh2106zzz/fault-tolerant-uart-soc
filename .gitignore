@@ -7,3 +7,7 @@ transcript
 vsim.wlf
 **/*_bsp/
 **/obj/
+**/.metadata/
+*.elf
+*.objdump
+*.map
